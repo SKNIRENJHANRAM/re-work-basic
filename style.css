@@ -1,0 +1,12 @@
+/* *{
+    background: #000000;
+    Color: #b71515;
+
+} */
+body {
+    background-color: #000000;
+    color: #f0f0f0;
+    font-family: sans-serif;
+}
+th{padding:20px;text-align:left}
+td{padding:20px;text-align:left}
